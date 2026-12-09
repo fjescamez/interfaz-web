@@ -591,26 +591,6 @@ function ItemEmailComponent({
                         <IoMdFolderOpen />
                     </button>
 
-                    {canAssign && (
-                        <button
-                            type="button"
-                            title="Asignar"
-                            aria-label="Asignar correo"
-                            disabled={Boolean(
-                                workingAction
-                            )}
-                            onClick={event => {
-                                event.stopPropagation();
-
-                                runQuickAction(
-                                    "asignar"
-                                );
-                            }}
-                        >
-                            <MdAssignmentInd />
-                        </button>
-                    )}
-
                     {canArchive && (
                         <button
                             type="button"
@@ -628,6 +608,26 @@ function ItemEmailComponent({
                             }}
                         >
                             <MdArchive />
+                        </button>
+                    )}
+
+                    {canAssign && (
+                        <button
+                            type="button"
+                            title="Asignar"
+                            aria-label="Asignar correo"
+                            disabled={Boolean(
+                                workingAction
+                            )}
+                            onClick={event => {
+                                event.stopPropagation();
+
+                                runQuickAction(
+                                    "asignar"
+                                );
+                            }}
+                        >
+                            <MdAssignmentInd />
                         </button>
                     )}
 

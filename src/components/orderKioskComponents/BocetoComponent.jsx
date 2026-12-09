@@ -44,6 +44,8 @@ const { cliente_codigo, marca } = orderXml?.numero || {};
         );
     }
 
+    console.log("cliente_codigo", cliente_codigo)
+
     useEffect(() => {
         if (marca?.toLowerCase().includes("hacendado") || marca?.toLowerCase().includes("mercadona") || cliente_codigo === "0159") {
             setOpciones(prev =>

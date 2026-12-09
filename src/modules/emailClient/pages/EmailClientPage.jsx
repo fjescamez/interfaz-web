@@ -1521,7 +1521,7 @@ function EmailClientPage() {
                     setReplyingEmail(
                         currentEmail =>
                             getEmailId(currentEmail) ===
-                            selectedEmailId
+                                selectedEmailId
                                 ? currentEmail
                                 : selectedEmail
                     );
@@ -1754,18 +1754,18 @@ function EmailClientPage() {
                                         A Entrada
                                     </div>
                                 )}
-                                {(actionAsignar) && (
-                                    <div className={`filtersButton action`}
-                                        onClick={() => handleBulkAction("asignar")}>
-                                        <MdAssignmentInd />
-                                        Asignar
-                                    </div>
-                                )}
                                 {(actionArchivar) && (
                                     <div className={`filtersButton action`}
                                         onClick={() => handleBulkAction("archivar")}>
                                         <MdArchive />
                                         Archivar
+                                    </div>
+                                )}
+                                {(actionAsignar) && (
+                                    <div className={`filtersButton action`}
+                                        onClick={() => handleBulkAction("asignar")}>
+                                        <MdAssignmentInd />
+                                        Asignar
                                     </div>
                                 )}
                                 {(actionParar) && (
