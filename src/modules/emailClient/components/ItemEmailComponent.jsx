@@ -581,6 +581,26 @@ function ItemEmailComponent({
                         </button>
                     )}
 
+                    {canAssign && (
+                        <button
+                            type="button"
+                            title="Asignar"
+                            aria-label="Asignar correo"
+                            disabled={Boolean(
+                                workingAction
+                            )}
+                            onClick={event => {
+                                event.stopPropagation();
+
+                                runQuickAction(
+                                    "asignar"
+                                );
+                            }}
+                        >
+                            <MdAssignmentInd />
+                        </button>
+                    )}
+
                     <button
                         type="button"
                         title="Carpeta"
@@ -590,6 +610,8 @@ function ItemEmailComponent({
                     >
                         <IoMdFolderOpen />
                     </button>
+
+
 
                     {canArchive && (
                         <button
@@ -611,25 +633,9 @@ function ItemEmailComponent({
                         </button>
                     )}
 
-                    {canAssign && (
-                        <button
-                            type="button"
-                            title="Asignar"
-                            aria-label="Asignar correo"
-                            disabled={Boolean(
-                                workingAction
-                            )}
-                            onClick={event => {
-                                event.stopPropagation();
 
-                                runQuickAction(
-                                    "asignar"
-                                );
-                            }}
-                        >
-                            <MdAssignmentInd />
-                        </button>
-                    )}
+
+
 
                     {canDelete && (
                         <button

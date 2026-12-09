@@ -1722,6 +1722,14 @@ function EmailClientPage() {
                                     Limpiar selección
                                 </div>
 
+                                {(actionAsignar) && (
+                                    <div className={`filtersButton action`}
+                                        onClick={() => handleBulkAction("asignar")}>
+                                        <MdAssignmentInd />
+                                        Asignar
+                                    </div>
+                                )}
+
                                 {selectedCount === 1 && (
                                     <>
                                         <div className={`filtersButton action`}
@@ -1761,13 +1769,7 @@ function EmailClientPage() {
                                         Archivar
                                     </div>
                                 )}
-                                {(actionAsignar) && (
-                                    <div className={`filtersButton action`}
-                                        onClick={() => handleBulkAction("asignar")}>
-                                        <MdAssignmentInd />
-                                        Asignar
-                                    </div>
-                                )}
+
                                 {(actionParar) && (
                                     <div className={`filtersButton action`}
                                         onClick={() => handleBulkAction("parar")}>
